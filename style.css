@@ -671,7 +671,7 @@ body.night :is(.topnav a[aria-current="page"], .bar button.main, .actions .send,
   color: #0a1d44;
 }
 body.night :is(.bar button, .actions button) { border-color: #9cc8ff; }
-body.night :is(.tray .clear, .post .tools, .post .links a) { color: #8fc4ff; }
+body.night :is(.tray .clear, .post .tools) { color: #8fc4ff; }
 body.night .choice { background: #24488f; }
 body.night :is(.message input, .message textarea) { background: #0b1a3e; border-color: #3d66b8; color: #e8f1ff; }
 body.night :is(.post .close, .message .close) { background: #2f6fd6; }
