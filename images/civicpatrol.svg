@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="520" viewBox="0 0 131 121" preserveAspectRatio="xMidYMid slice">
+  <rect width="131" height="121" fill="#ecf4ee"/>
+  <!-- the CivicPatrol logo mark -->
+  <g transform="translate(35.5 14) scale(.3)">
+    <rect x="6" y="160" width="188" height="30" rx="6" fill="#111412"/>
+    <g fill="#ffc414">
+      <rect x="18" y="172" width="24" height="6" rx="1"/>
+      <rect x="56" y="172" width="24" height="6" rx="1"/>
+      <rect x="120" y="172" width="24" height="6" rx="1"/>
+      <rect x="158" y="172" width="24" height="6" rx="1"/>
+    </g>
+    <path d="M100 8C62 8 34 36 34 74C34 118 86 160 100 176C114 160 166 118 166 74C166 36 138 8 100 8Z" fill="#0b5134"/>
+    <circle cx="100" cy="74" r="36" fill="#ffc414"/>
+    <path d="M82 75L95 88L120 62" fill="none" stroke="#111412" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#0b5134" text-anchor="middle" font-family="'Century Gothic','Segoe UI',sans-serif">
+    <text x="65.5" y="92" font-size="13" font-weight="bold">CivicPatrol</text>
+    <text x="66" y="104" font-size="6.5" letter-spacing="1.5">LARAVEL + MYSQL</text>
+  </g>
+</svg>
